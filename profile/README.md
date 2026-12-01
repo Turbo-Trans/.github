@@ -1,35 +1,25 @@
 <p><a href="https://lasttik.com/"><img src="https://raw.githubusercontent.com/Turbo-Trans/.github/main/profile/assets/lasttik-logo.png" alt="Lasttik" width="360"></a></p>
 
-### Daha verimli ve sürdürülebilir lojistik
+# Lasttik · Turbo-Trans
 
-Lasttik; sipariş, ürün, depo ve sevkiyat süreçlerini tek platformda buluşturan bir lojistik yönetim ve optimizasyon çözümüdür.
+### Siparişten sevkiyata daha düzenli, daha verimli lojistik
 
-İşletmelerin yük hareketlerini takip etmesine, araçlarını daha verimli kullanmasına ve sevkiyatlarını daha düzenli planlamasına yardımcı olur.
+Lasttik, işletmelerin sipariş, ürün, depo ve sevkiyat süreçlerini tek bir platformda yönetmesine yardımcı olan bir lojistik çözümüdür. Operasyon ekiplerinin yük hareketlerini takip etmesini, araç kapasitesini daha iyi değerlendirmesini ve sevkiyatlarını daha kolay planlamasını destekler.
 
-## Neler yapıyoruz?
+## Neler sunuyoruz?
 
-- **Sipariş ve ürün yönetimi:** Operasyon bilgilerini tek merkezde topluyoruz.
-- **Depo takibi:** Depoya giren yükleri ve ürün hareketlerini görünür hale getiriyoruz.
-- **Yükleme optimizasyonu:** Hacim, ağırlık ve 3D yerleşim üzerinden daha verimli yükleme planlarını destekliyoruz.
-- **Sevkiyat planlama:** Araç doluluğunu artırmaya ve gereksiz seferleri azaltmaya yardımcı oluyoruz.
-- **Sürdürülebilirlik:** Operasyonun yakıt tüketimi ve karbon etkisini değerlendirmeyi destekliyoruz.
+- **Sipariş ve ürün takibi:** Operasyon bilgilerini tek merkezde toplama, günlük işleri daha kolay takip etme.
+- **Depo görünürlüğü:** Depoya giren yükleri ve ürün hareketlerini izleme.
+- **Yükleme planlama:** Yüklerin hacmini, ağırlığını ve araç içindeki yerleşimini birlikte değerlendirme.
+- **Sevkiyat yönetimi:** Araç doluluğunu ve taşıma planlarını daha verimli hale getirmeyi destekleme.
+- **Kaynak kullanımı:** Yakıt tüketimi ve karbon etkisini değerlendirmeye yardımcı olma.
 
 ## Amacımız
 
-Lojistik operasyonlarını daha kolay yönetilebilir, ölçülebilir ve verimli hale getirmek; kaynakların daha iyi kullanılmasına katkı sağlamak.
+Lojistikte birbirine bağlı işleri daha anlaşılır ve yönetilebilir hale getirmek. Daha iyi planlanan yüklemeler ve sevkiyatlarla zamanın, araçların ve kaynakların verimli kullanılmasına katkı sağlamak istiyoruz.
 
-## Biz kimiz?
+## Ekip ve iletişim
 
-Biz, Lasttik'i geliştiren ekibiz. Lojistikte günlük işlerin daha düzenli ilerlemesi için yazılım geliştiriyoruz. Çalışmalarımızın merkezinde, operasyon ekiplerinin ihtiyaçlarını anlaşılır ve kullanışlı çözümlere dönüştürmek var.
+[Esat Küçe](https://github.com/esatkee) · [Ritvan Angous](https://github.com/rid-ang) · [Muhammed Sait Yıldırım](https://github.com/Zarner1)
 
-## Ekibimiz
-
-- **[Esat Küçe](https://github.com/esatkee)**
-- **[Ritvan Angous](https://github.com/rid-ang)**
-- **[Muhammed Sait Yıldırım](https://github.com/Zarner1)**
-
-## Daha fazla bilgi
-
-Projemiz hakkında detaylı bilgi almak, iş birliği fırsatlarını değerlendirmek veya sorularınızı paylaşmak için ekibimizle GitHub profilleri üzerinden bağlantı kurabilirsiniz. Çözümlerimizi daha yakından tanımak için web sitemizi ziyaret edebilirsiniz.
-
-🌐 [Web sitemizi ziyaret edin](https://lasttik.com/)
+Proje ve iş birliği için ekibimizle iletişime geçebilir veya [Lasttik web sitesini](https://lasttik.com/) ziyaret edebilirsiniz.
